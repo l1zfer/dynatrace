@@ -7,7 +7,7 @@
 - Moved from multiple solution software (a market trend) to a single software intelligence platform
     - No different products to serve different purposes: Dynatrace is the company and the product
 - Provides monitoring for applications, infrastructure, security, digital experience and business analytics
-- Uses a causation-based AI engine to help find identify causes of problems more quickly
+- Uses a causation-based AI engine to help identify causes of problems more quickly
 
 ## Platform Architecture
 - **Data collector**: collects data in three different ways
