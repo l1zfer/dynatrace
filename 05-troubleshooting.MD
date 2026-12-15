@@ -1,7 +1,7 @@
 # Troubleshooting Performance Problems with Dynatrace
 ## Detecting Anomalies with Dynatrace AI (Davis)
 - Uses machine learning algorithms for data analysis
-- Causation engine - identifies performance problems and root causes
+- Causal AI engine - identifies performance problems and root causes
 - Needs time to collect data and create a performance baseline
 - Capable of predicting performance issues, for proactive intervention
 
@@ -11,7 +11,7 @@
 - Sharing and collaboration are easier, with visualization tiles
 
 ## Finding Problems with Service-Level Objectives (SLOs)
-- SLOs specify performance targets and metrics (a desired value that must be met); Service-level indicators (SLIs) are those values (response time, error rate, throughtput, availability...)
+- SLOs specify performance targets and metrics (a desired value that must be met); Service-level indicators (SLIs) are those values (response time, error rate, throughput, availability...)
     - Based on principles from Google's SRE book
 - Dynatrace has a feature that provides methods for configuring and tracking SLOs
     - Set performance targets to monitor application health, preventing and resolving issues proactively

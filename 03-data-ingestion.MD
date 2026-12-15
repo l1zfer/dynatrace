@@ -4,7 +4,7 @@
 - Installed on the host to be monitored, running whatever applications to be analyzed in Dynatrace
 - Once installed, scans the host to automatically identify all running processes; for those processes supported, it injects the appropriate code modules
 - Operates in **full-stack mode** (default; gives performance data for applications and infrastructure) or **infrastructure mode** (performance data centered around infrastructure, with a smaller cost)
-- Requires process restart after installation; then, data starts flowing back to Dynatrace over a secure port 443 connection on one-way only (OneAgent to Dynatrace)
+- Data starts flowing back to Dynatrace over a secure port 443 connection on one-way only (OneAgent to Dynatrace)
     - Data includes system and application processes for monitoring
     - Injects JavaScript tag allowing to do RUM for DEM
     - Collects log files for troubleshooting

@@ -19,7 +19,7 @@
 - Analyzing trends helps identifying patterns, behavior and anomalies
 
 ## Querying Data with Dynatrace User Sessions Query Language (USQL)
-- SQL-like syntax to query user session data
+- Legacy SQL-like syntax to query user session data, replaced by Dynatrace Query Language (DQL)
     - User actions, duration, errors
 - Allows filtering data based on conditions, to understand user experience
 - Results can be displayed in table, chart or single value formats

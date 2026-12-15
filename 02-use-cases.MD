@@ -8,7 +8,7 @@
     - Identifies and fixes code errors and memory problems
     - PurePath distributed tracing helps in identifying every call made
     - Set up notifications
-- Service monitoring to make microservice monitoring easier with Smartsacpe topology
+- Service monitoring to make microservice monitoring easier with Smartscape topology
     - Identify app dependencies for service troubleshooting
 
 ## Infrastructure
